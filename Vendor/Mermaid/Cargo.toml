@@ -1,0 +1,13 @@
+[package]
+name = "codex-mermaid"
+version = "0.178.0"
+edition = "2024"
+license = "Apache-2.0"
+
+[lib]
+name = "codex_mermaid"
+path = "src/lib.rs"
+doctest = false
+
+[dependencies]
+unicode-width = "0.2"

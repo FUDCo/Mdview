@@ -1,0 +1,19 @@
+OpenAI Codex
+Copyright 2025 OpenAI
+
+This project includes code derived from [Ratatui](https://github.com/ratatui/ratatui), licensed under the MIT license.
+Copyright (c) 2016-2022 Florian Dehau
+Copyright (c) 2023-2025 The Ratatui Developers
+
+mdview adaptation
+
+Source: https://github.com/openai/codex/tree/1009efd55b938f3e7c7e04d2ca19e4e54b2d389d/codex-rs
+Tag: rust-v0.178.0
+
+Codex/src contains selected portions of tui/src, config/src/tui_rendering.rs
+and utils/string/src/lib.rs. Codex/assets/themes comes from tui/assets/themes.
+Mermaid/src contains the corresponding mermaid crate. Workspace dependencies,
+tests, interactive terminal support, session integration and clipboard handling
+have been removed or reduced for standalone use. The adapter uses local file
+URL conversion, visible link targets, default rendering preferences, and a
+noninteractive palette. See LICENSE and LICENSE-ratatui in this directory.

@@ -1,0 +1,21 @@
+[package]
+name = "codex-renderer"
+version = "0.178.0"
+edition = "2024"
+license = "Apache-2.0"
+publish = false
+
+[dependencies]
+codex-mermaid = { path = "../Mermaid" }
+itertools = "0.14"
+pulldown-cmark = { version = "0.10", default-features = false, features = ["html"] }
+ratatui = { version = "0.30.2", default-features = false, features = ["underline-color"] }
+regex-lite = "0.1.8"
+syntect = { version = "5", default-features = false, features = ["parsing", "plist-load", "regex-onig"] }
+textwrap = "0.16.2"
+tracing = "0.1"
+two-face = { version = "0.5", default-features = false, features = ["syntect-onig"] }
+unicode-segmentation = "1.12"
+unicode-width = "0.2"
+url = "2.5"
+percent-encoding = "2.3"

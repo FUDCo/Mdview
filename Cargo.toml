@@ -1,0 +1,17 @@
+[package]
+name = "mdview"
+version = "0.1.0"
+edition = "2024"
+description = "Render Markdown in the terminal with the Codex CLI renderer"
+repository = "https://github.com/FUDCo/Mdview"
+license = "MIT"
+publish = false
+
+[dependencies]
+codex-renderer = { path = "Vendor/Codex" }
+ratatui = { version = "0.30.2", default-features = false }
+terminal_size = "0.4.3"
+nu-ansi-term = "0.50"
+
+[profile.release]
+strip = true
