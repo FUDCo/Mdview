@@ -3,6 +3,18 @@
 Render a UTF-8 Markdown file directly in the terminal with the Codex CLI
 renderer. The executable works offline without a Codex installation or account.
 
+## Install with Homebrew
+
+On macOS or Linux, use the [FUDCo tap](https://github.com/FUDCo/homebrew-tap).
+
+```sh
+brew install fudco/tap/mdview
+mdview README.md
+```
+
+Homebrew builds mdview from source and installs Rust as a build dependency.
+To update, run `brew update` followed by `brew upgrade fudco/tap/mdview`.
+
 ## Install from source
 
 Install Rust with Cargo, a C compiler, and Make. On macOS, the Xcode Command
