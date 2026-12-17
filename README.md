@@ -3,6 +3,17 @@
 Render a UTF-8 Markdown file directly in the terminal with the Codex CLI
 renderer. The executable works offline without a Codex installation or account.
 
+I created this (or, rather, told the bot to create this) because I was
+constantly being distracted by the purely cosmetic differences between documents
+output by Codex directly and renders of the same documents output by other
+Markdown renderers available in Homebrew (in my case,
+[glow](https://github.com/charmbracelet/glow) and
+[rich-cli](https://github.com/textualize/rich-cli) -- nothing wrong with either
+of those; it's just that the minor visual differences kept causing my brain to
+momentarily glitch every time I tried to read documentation). I asked Codex to
+produce a CLI tool that used its own renderer and it just did. This has made my
+life ever so slightly better, so now I'm sharing it with you.
+
 ## Install with Homebrew
 
 On macOS or Linux, use the [FUDCo tap](https://github.com/FUDCo/homebrew-tap).
